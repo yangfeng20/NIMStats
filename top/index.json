@@ -1,16 +1,16 @@
 {
-  "best_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
-  "provider": "nvidia",
-  "score": 78,
+  "best_model": "poolside/laguna-xs-2.1",
+  "provider": "poolside",
+  "score": 79,
   "intelligence": null,
-  "uptime": 97.8,
-  "avg_response_time_ms": 5541.777777777777,
-  "best_response_time_ms": 3043,
-  "avg_time_to_first_token_ms": 486.9,
-  "avg_throughput_tps": 104.5,
-  "total_runs": 46,
+  "uptime": 100.0,
+  "avg_response_time_ms": 4696.466666666666,
+  "best_response_time_ms": 1968,
+  "avg_time_to_first_token_ms": 242.9,
+  "avg_throughput_tps": 102.6,
+  "total_runs": 45,
   "success_count": 45,
-  "wins": 5,
-  "last_seen": "2026-12-03T01:57:43Z",
-  "generated_at": "2026-12-03T02:01:07Z"
+  "wins": 23,
+  "last_seen": "2026-12-03T02:57:44Z",
+  "generated_at": "2026-12-03T03:01:39Z"
 }
