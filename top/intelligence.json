@@ -3,14 +3,14 @@
   "provider": "nvidia",
   "score": 65,
   "intelligence": null,
-  "uptime": 99.2,
-  "avg_response_time_ms": 5307.386363636364,
+  "uptime": 99.3,
+  "avg_response_time_ms": 5343.278195488721,
   "best_response_time_ms": 3029,
-  "avg_time_to_first_token_ms": 350.0,
-  "avg_throughput_tps": 106.3,
-  "total_runs": 133,
-  "success_count": 132,
+  "avg_time_to_first_token_ms": 359.5,
+  "avg_throughput_tps": 105.9,
+  "total_runs": 134,
+  "success_count": 133,
   "wins": 11,
-  "last_seen": "2026-12-06T17:00:03Z",
-  "generated_at": "2026-12-06T17:03:09Z"
+  "last_seen": "2026-12-06T18:00:04Z",
+  "generated_at": "2026-12-06T18:10:45Z"
 }
