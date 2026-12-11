@@ -1,1 +1,1 @@
-mistralai/mistral-large-4-1t-a52b
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning

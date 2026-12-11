@@ -1,16 +1,16 @@
 {
-  "best_model": "mistralai/mistral-large-4-1t-a52b",
-  "provider": "mistralai",
+  "best_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "provider": "nvidia",
   "score": 65,
   "intelligence": null,
-  "uptime": 100.0,
-  "avg_response_time_ms": 77642.80078125,
-  "best_response_time_ms": 10833,
-  "avg_time_to_first_token_ms": 18611.3,
-  "avg_throughput_tps": 12.3,
-  "total_runs": 256,
+  "uptime": 99.6,
+  "avg_response_time_ms": 5403.1640625,
+  "best_response_time_ms": 3029,
+  "avg_time_to_first_token_ms": 331.9,
+  "avg_throughput_tps": 101.5,
+  "total_runs": 257,
   "success_count": 256,
-  "wins": 0,
-  "last_seen": "2026-12-11T20:03:11Z",
-  "generated_at": "2026-12-11T20:09:48Z"
+  "wins": 32,
+  "last_seen": "2026-12-11T21:03:14Z",
+  "generated_at": "2026-12-11T21:08:43Z"
 }
