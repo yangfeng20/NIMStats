@@ -1,16 +1,16 @@
 {
   "best_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
   "provider": "nvidia",
-  "score": 98,
+  "score": 97,
   "intelligence": 6.0,
   "uptime": 99.2,
-  "avg_response_time_ms": 9766.468085106382,
+  "avg_response_time_ms": 9779.266949152543,
   "best_response_time_ms": 3970,
-  "avg_time_to_first_token_ms": 405.9,
-  "avg_throughput_tps": 127.1,
-  "total_runs": 237,
-  "success_count": 235,
+  "avg_time_to_first_token_ms": 405.7,
+  "avg_throughput_tps": 127.0,
+  "total_runs": 238,
+  "success_count": 236,
   "wins": 0,
-  "last_seen": "2026-12-11T01:02:43Z",
-  "generated_at": "2026-12-11T01:04:40Z"
+  "last_seen": "2026-12-11T02:02:45Z",
+  "generated_at": "2026-12-11T02:05:21Z"
 }
