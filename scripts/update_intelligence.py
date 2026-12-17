@@ -78,7 +78,7 @@ def fetch_intelligence_from_api(api_key: str) -> dict[str, float]:
 
         return api_scores
     except Exception as e:
-        print(f"Warning: Failed to fetch from Artificial Analysis API ({e}). Leaving scores as NULL/N/A.", file=sys.stderr)
+        print(f"Warning: Failed to fetch from Artificial Analysis API ({e}). Existing scores will be preserved.", file=sys.stderr)
         return {}
 
 
@@ -130,33 +130,40 @@ def main() -> int:
     try:
         init_db_schema(conn)
         
-        # Check API Key
+        # A failed or empty API response must never erase scores already stored
+        # in the database. A successful response only updates models it matches;
+        # newly added models without a match remain NULL.
         api_key = os.environ.get("ARTIFICIAL_ANALYSIS_API_KEY")
         if not api_key:
-            print("Warning: ARTIFICIAL_ANALYSIS_API_KEY env var is missing. Skipping API fetch (resetting scores to NULL/N/A).")
-            
-        api_scores = fetch_intelligence_from_api(api_key) if api_key else {}
-        
-        # Query models
+            print("Warning: ARTIFICIAL_ANALYSIS_API_KEY env var is missing. Existing scores will be preserved.", file=sys.stderr)
+            api_scores = {}
+        else:
+            api_scores = fetch_intelligence_from_api(api_key)
+
+        if not api_scores:
+            print("Warning: No usable intelligence scores were fetched. Existing scores will be preserved.", file=sys.stderr)
+            return 0
+
         models = [row[0] for row in conn.execute("SELECT name FROM models").fetchall()]
-        
         updated_count = 0
+        preserved_count = 0
         for model in models:
-            score = None
-            
-            # Try matching with API results if we have them
-            if api_scores:
-                score = fuzzy_match_score(model, api_scores)
-                
-            # Update database record (None -> NULL in SQLite)
+            score = fuzzy_match_score(model, api_scores)
+            if score is None:
+                preserved_count += 1
+                continue
+
             conn.execute(
                 "UPDATE models SET intelligence_score = ? WHERE name = ?",
                 (score, model)
             )
             updated_count += 1
-            
+
         conn.commit()
-        print(f"OK: Successfully updated intelligence scores for {updated_count} models in history.db")
+        print(
+            f"OK: Updated intelligence scores for {updated_count} models; "
+            f"preserved existing scores for {preserved_count} unmatched models."
+        )
         
     finally:
         conn.close()
