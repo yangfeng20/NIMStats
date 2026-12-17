@@ -1,16 +1,16 @@
 {
-  "best_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "best_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
   "provider": "nvidia",
-  "score": 84,
+  "score": 79,
   "intelligence": null,
-  "uptime": 99.5,
-  "avg_response_time_ms": 10833.5390625,
-  "best_response_time_ms": 3970,
-  "avg_time_to_first_token_ms": 950.2,
-  "avg_throughput_tps": 122.6,
-  "total_runs": 386,
-  "success_count": 384,
-  "wins": 0,
-  "last_seen": "2026-12-17T07:06:44Z",
-  "generated_at": "2026-12-17T07:12:46Z"
+  "uptime": 99.7,
+  "avg_response_time_ms": 6726.722797927461,
+  "best_response_time_ms": 3029,
+  "avg_time_to_first_token_ms": 323.0,
+  "avg_throughput_tps": 91.8,
+  "total_runs": 387,
+  "success_count": 386,
+  "wins": 42,
+  "last_seen": "2026-12-17T09:06:41Z",
+  "generated_at": "2026-12-17T09:17:05Z"
 }
